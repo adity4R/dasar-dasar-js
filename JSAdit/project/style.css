@@ -1,0 +1,289 @@
+
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #06164f, #001044, #073b83);
+    color: white;
+    min-height: 100vh;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* =========================
+   JUDUL
+========================= */
+h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    font-weight: 900;
+    text-transform: uppercase;
+    color: white;
+    text-shadow:
+        0 0 10px #00aaff,
+        0 0 25px #008cff,
+        0 0 40px #005eff;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 0 0 12px #008cff;
+    text-align: center;
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+    color: #7ddaff;
+    text-align: center;
+}
+
+/* =========================
+   PARAGRAF
+========================= */
+p {
+    font-size: 18px;
+    margin: 15px auto;
+    max-width: 850px;
+    color: #e8efff;
+    text-align: center;
+}
+
+/* =========================
+   SECTION
+========================= */
+section {
+    margin: 40px auto;
+    padding: 35px;
+    max-width: 1000px;
+    background: rgba(0, 15, 65, 0.55);
+    border: 1px solid rgba(0, 170, 255, 0.25);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+    text-align: center;
+}
+
+.text-content {
+    width: 100%;
+    text-align: center;
+}
+
+.image-content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   FOTO / GAMBAR
+========================= */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.foto {
+    display: block;
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 15px;
+    object-fit: contain;
+    box-shadow: 0 0 20px rgba(0, 140, 255, 0.4);
+}
+
+.foto-besar {
+    width: 500px;
+}
+
+.foto-kecil {
+    width: 200px;
+}
+
+/* =========================
+   CODE BLOCK
+========================= */
+pre {
+    width: 90%;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 20px;
+    background: #080f27;
+    color: #7ee7ff;
+    border-radius: 12px;
+    border-left: 5px solid #00aaff;
+    overflow-x: auto;
+    text-align: left;
+    font-size: 16px;
+}
+
+code {
+    font-family: Consolas, monospace;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+    background: linear-gradient(135deg, #008cff, #0046c7);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 15px auto;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #00c6ff, #0066ff);
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #008cff;
+}
+
+/* =========================
+   INPUT
+========================= */
+input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    border: 1px solid #168cff;
+    border-radius: 8px;
+    background: #071536;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    text-align: center;
+}
+
+input:focus {
+    box-shadow: 0 0 12px #008cff;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #020b2c;
+    color: #9bbcff;
+    border-top: 1px solid #164a91;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .foto {
+        width: 85%;
+    }
+
+    pre {
+        width: 100%;
+        font-size: 14px;
+    }
+
+/* =========================
+   POSISI DUA GAMBAR
+========================= */
+.galeri {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 30px;
+    gap: 30px;
+}
+
+.galeri .foto {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #008cff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .galeri {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .galeri .foto {
+        width: 85%;
+    }
+}
+
+}
